@@ -1,0 +1,20 @@
+Nutritional_Status,Meal_Time,Food_Item,Food_Group,Portion_Size,Calories,Notes
+Normal,Morning,Milk,Milk & Milk Products,200 ml,130,
+Undernourished,Morning,Milk + Sugar,Milk & Milk Products + Sugar,200 ml + 5g,150,
+Overweight,Morning,Milk,Milk & Milk Products,200 ml,130,No sugar
+Normal,Breakfast,Idli/Dosa + Chutney + Egg,Cereal + Pulses + Egg + Vegetables,75g + 15g + 100g + 50g,380,
+Undernourished,Breakfast,Idli/Dosa + Chutney + Egg,Cereal + Pulses + Egg + Vegetables,75g + 30g + 100g + 50g,410,Increase pulses
+Overweight,Breakfast,Idli/Dosa + Chutney + Egg,Cereal + Pulses + Egg + Vegetables,70g + 15g + 100g + 50g,360,Reduce cereals
+All,Snack,Seasonal Fruit,Fruits,100g,60,
+Normal,Lunch,Rice + Chicken + Veg + Salad + Curd,Cereal + Flesh Food + Vegetables + Milk,100g + 30g + 200g + 50g + 100ml,600,
+Undernourished,Lunch,Rice + Chicken + Veg + Salad + Curd,Cereal + Flesh Food + Vegetables + Milk,100g + 30g + 200g + 50g + 100ml,620,More vegetables
+Overweight,Lunch,Rice + Chicken + Veg + Salad + Curd,Cereal + Flesh Food + Vegetables + Milk,90g + 30g + 200g + 50g + 100ml,580,Reduce cereals
+Normal,Evening Snack,Fruit + Nuts,Fruits + Nuts,100g + 30g,250,
+Undernourished,Evening Snack,Fruit + Nuts,Fruits + Nuts,100g + 35g,270,Slightly more nuts
+Overweight,Evening Snack,Fruit + Nuts,Fruits + Nuts,100g + 20g,200,Reduce nuts
+Normal,Dinner,Rice + Dal + Greens + Veg + Curd,Cereal + Pulses + Vegetables + Milk,100g + 15g + 50g + 100g + 100ml,550,
+Undernourished,Dinner,Rice + Dal + Greens + Veg + Curd,Cereal + Pulses + Vegetables + Milk,100g + 30g + 50g + 100g + 100ml,580,Increase pulses
+Overweight,Dinner,Rice + Dal + Greens + Veg + Curd,Cereal + Pulses + Vegetables + Milk,90g + 15g + 50g + 100g + 100ml,520,Reduce cereals
+Normal,Night,Milk + Sugar,Milk & Milk Products + Sugar,100ml + 5g,90,
+Undernourished,Night,Milk + Sugar,Milk & Milk Products + Sugar,100ml + 5g,90,
+Overweight,Night,Milk,Milk & Milk Products,100ml,65,No sugar
